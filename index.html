@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ipon Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-piggy-bank"></i>
+
+<h2>Ipon Tracker</h2>
+
+</div>
+
+<nav>
+
+<a href="#dashboard">Dashboard</a>
+
+<a href="#prediction">Prediction</a>
+
+<a href="#history">History</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>
+
+Track Every Peso You Save
+
+</h1>
+
+<p>
+
+Monitor your savings and predict how much money you can achieve in the future.
+
+</p>
+
+</section>
+
+<section class="dashboard" id="dashboard">
+
+<div class="card balance">
+
+<h3>Total Savings</h3>
+
+<h1 id="balance">
+
+₱0.00
+
+</h1>
+
+</div>
+
+<div class="card goal">
+
+<h3>Savings Goal</h3>
+
+<input
+type="number"
+id="goalInput"
+placeholder="Enter Goal">
+
+<button id="setGoal">
+
+Set Goal
+
+</button>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<p id="goalText">
+
+₱0 / ₱0
+
+</p>
+
+</div>
+
+</section>
+
+<section class="money">
+
+<div class="card">
+
+<h2>
+
+<i class="fa-solid fa-plus"></i>
+
+Add Money
+
+</h2>
+
+<input
+type="number"
+id="moneyInput"
+placeholder="Enter Amount">
+
+<button id="addMoney">
+
+Deposit
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+<i class="fa-solid fa-minus"></i>
+
+Withdraw
+
+</h2>
+
+<input
+type="number"
+id="withdrawInput"
+placeholder="Enter Amount">
+
+<button id="withdrawMoney">
+
+Withdraw
+
+</button>
+
+</div>
+
+</section>
+<!-- ================= PREDICTION ================= -->
+
+<section class="prediction" id="prediction">
+
+    <h1>Savings Prediction</h1>
+
+    <div class="prediction-container">
+
+        <div class="card">
+
+            <h3>How much will you save?</h3>
+
+            <label>Deposit Amount</label>
+
+            <input type="number" id="predictAmount" placeholder="Example: 50">
+
+            <label>Saving Frequency</label>
+
+            <select id="frequency">
+
+                <option value="1">Every Day</option>
+
+                <option value="7">Every Week</option>
+
+                <option value="30">Every Month</option>
+
+            </select>
+
+            <label>Prediction Period</label>
+
+            <select id="period">
+
+                <option value="30">1 Month</option>
+
+                <option value="90">3 Months</option>
+
+                <option value="180">6 Months</option>
+
+                <option value="365">1 Year</option>
+
+            </select>
+
+            <button id="predictBtn">
+
+                Calculate Prediction
+
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Prediction Result</h3>
+
+            <h2 id="predictionResult">
+
+                ₱0.00
+
+            </h2>
+
+            <p>
+
+                Estimated Total Savings
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CHART ================= -->
+
+<section class="chart-section">
+
+    <h1>Savings Growth</h1>
+
+    <div class="card">
+
+        <canvas id="myChart"></canvas>
+
+    </div>
+
+</section>
+
+<!-- ================= HISTORY ================= -->
+
+<section class="history" id="history">
+
+    <h1>Deposit History</h1>
+
+    <div class="card">
+
+        <ul id="historyList">
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section class="achievements">
+
+    <h1>Achievements</h1>
+
+    <div class="achievement-grid">
+
+        <div class="achievement">
+
+            🥉
+
+            <h3>First ₱500</h3>
+
+            <p>Save your first ₱500</p>
+
+        </div>
+
+        <div class="achievement">
+
+            🥈
+
+            <h3>₱5,000 Saver</h3>
+
+            <p>Reach ₱5,000 savings</p>
+
+        </div>
+
+        <div class="achievement">
+
+            🥇
+
+            <h3>₱10,000 Saver</h3>
+
+            <p>Reach ₱10,000 savings</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h2>
+
+        Ipon Tracker
+
+    </h2>
+
+    <p>
+
+        Track • Save • Achieve
+
+    </p>
+
+    <p>
+
+        © 2026 All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<!-- Chart.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
